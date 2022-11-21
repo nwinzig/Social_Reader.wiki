@@ -25,16 +25,16 @@
 * authorized user can view all their reviews and a review on the book details page
 
 ## Feature - forum
-# authorized user can create posts in a public forum
-# authorized user can delete their forum post
-# authorized user can update their forum post
-# users can view form posts and comments
+* authorized user can create posts in a public forum
+* authorized user can delete their forum post
+* authorized user can update their forum post
+* users can view form posts and comments
 
 ## Feature - Comment
-# authorized user can leave comments on a forum post
-# authorized user can update their comment
-# authorized user can delete their post
-# authorized user can view their comments and others
+* authorized user can leave comments on a forum post
+* authorized user can update their comment
+* authorized user can delete their post
+* authorized user can view their comments and others
 
 ## feature - Search
-# users can search for books and bookclubs
+* users can search for books and bookclubs
