@@ -40,4 +40,33 @@
 ## Delete a book:
 * As an authorized user I want to be able to delete the book I added.
 
-# 
+# Review:
+## Create a review:
+* As an authorized user I want to be able to create a review for a book.
+
+## Update a review:
+* As an authorized user I want to be able to update a review I posted.
+
+## Delete a review:
+* As an authorized user I want to be able to delete a review I posted.
+
+## View reviews:
+* As a user I can view reviews for a book.
+
+# Forum:
+## Create a forum post:
+* As an authorized user I want to be able to create a public forum post.
+
+## View forum posts:
+* As a user I want to be able to view all posts in the forum.
+* As an authorized user I want to be able to view all of my own forum posts.
+
+## Update a forum post:
+* As an authorized user I want to be able to update my forum post.
+
+## Delete a forum post:
+* As an authorized user I want to be able to delete my forum post.
+
+# Search:
+## As a user I want to be able to search results for books and bookclubs.
+
