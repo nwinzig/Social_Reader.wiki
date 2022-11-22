@@ -1,0 +1,15 @@
+## Splash page when not logged in
+![Screen Shot 2022-11-21 at 7 17 28 PM](https://user-images.githubusercontent.com/91198301/203184055-e593a095-d5cd-43ff-985a-e8172a964f22.png)
+
+## Splash page when logged in
+![Screen Shot 2022-11-21 at 7 18 07 PM](https://user-images.githubusercontent.com/91198301/203184160-a0f164c1-ee15-4909-a03a-c9a3b0113444.png)
+
+## BookClub details
+<img width="581" alt="Screen Shot 2022-11-21 at 7 29 57 PM" src="https://user-images.githubusercontent.com/91198301/203185457-ce8687e1-01cd-4cbf-b671-fe35fbdb9107.png">
+
+## Book page
+![Screen Shot 2022-11-21 at 7 37 45 PM](https://user-images.githubusercontent.com/91198301/203186224-1c1a3729-7fca-4649-b091-8774654f882c.png)
+
+## My clubs 
+<img width="583" alt="Screen Shot 2022-11-21 at 7 42 04 PM" src="https://user-images.githubusercontent.com/91198301/203186707-8a6f112d-729f-4bf2-80ff-91169e2555dd.png">
+
